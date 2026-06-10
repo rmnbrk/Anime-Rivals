@@ -1,0 +1,152 @@
+#index .conteneur-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    /* Utilisation de min-height pour que le contenu puisse s'étendre sur mobile */
+    min-height: calc(100vh - 160px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-banner-small {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.hero-banner-small h1 {
+    font-family: 'Bangers', cursive;
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin: 0;
+    text-shadow: 2px 2px 0px #000;
+}
+
+.hero-banner-small p {
+    font-size: 1.1rem;
+    color: var(--texte-muet);
+    margin: 5px 0;
+}
+
+.game-hub-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.hub-card-compact {
+    height: 230px;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid var(--bordure);
+    text-decoration: none;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.hub-card-compact.combat {
+    background-image: linear-gradient(to top, rgba(0,0,0,0.9), transparent), url('../images/img_fond_index_combat.jpg');
+}
+
+.hub-card-compact.collection {
+    background-image: linear-gradient(to top, rgba(0,0,0,0.9), transparent), url('../images/img_fond_index_cartodex.jpg');
+}
+
+.hub-card-compact.boutique {
+    background-image: linear-gradient(to top, rgba(0,0,0,0.9), transparent), url('../images/img_fond_index_boutique.jpg');
+}
+
+.hub-card-compact:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+.hub-content-small {
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.hub-title-small {
+    font-family: 'Bangers';
+    font-size: 1.8rem;
+    color: #fff;
+    margin: 0;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.hub-desc-small {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-top: 5px;
+}
+
+.mini-rules {
+    background: rgba(15, 23, 42, 0.5);
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid var(--bordure);
+}
+
+.rules-label {
+    font-weight: 800;
+    color: var(--accent);
+}
+
+.pastille-small {
+    font-size: 0.85rem;
+    padding: 6px 15px;
+    background: var(--bleu-navy-2);
+    border-radius: 20px;
+    border: 1px solid var(--bordure);
+    font-weight: bold;
+    color: var(--texte);
+}
+
+@media screen and (max-width: 768px) {
+    #index .conteneur-principal {
+        height: auto !important;
+        padding: 40px 15px;
+        justify-content: flex-start;
+    }
+
+    .game-hub-row {
+        grid-template-columns: 1fr !important;
+        gap: 15px;
+    }
+
+    .hub-card-compact {
+        height: 150px !important;
+        align-items: center;
+    }
+
+    .hub-title-small {
+        font-size: 1.6rem;
+    }
+
+    .hub-desc-small {
+        font-size: 0.85rem;
+        max-width: 80%;
+    }
+
+    .mini-rules {
+        flex-direction: column !important;
+        gap: 12px !important;
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    .pastille-small {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

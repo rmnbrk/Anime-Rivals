@@ -1,0 +1,31 @@
+#defaite {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.titre-statut {
+    color: #c53030;
+    font-family: 'Bangers', cursive;
+    font-size: 4rem;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.message-statut {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #D2C8B7;
+    margin-bottom: 30px;
+}
+
+.groupe-cta {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#defaite .bouton-primaire {
+    background-color: #c53030;
+    border-color: #9b2c2c;
+}

@@ -1,0 +1,400 @@
+:root {
+    --bg-dark: #07090f;
+    --panel: #121622;
+    --accent: #00f2ff;
+    --danger: #ff3e3e;
+}
+
+body#jouer {
+    background: var(--bg-dark);
+    color: #fff;
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.game-screen {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px 70px 20px;
+    box-sizing: border-box;
+}
+
+.game-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--panel);
+    padding: 8px 25px;
+    border-radius: 12px;
+    border: 1px solid #1e2536;
+}
+
+.nav-block {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.nav-block:last-child {
+    justify-content: flex-end;
+}
+
+.btn-quit {
+    background: var(--danger);
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 5px;
+    font-family: 'Bangers', cursive;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-quit:hover {
+    background: #c0392b;
+    transform: scale(1.05);
+}
+
+.p-name {
+    font-family: 'Bangers', cursive;
+    font-size: 1.3rem;
+    color: #64748b;
+}
+
+.score-display {
+    font-family: 'Bangers', cursive;
+    font-size: 3.2rem;
+    text-shadow: 0 0 15px rgba(0,242,255,0.4);
+}
+
+.progress-center {
+    text-align: center;
+    min-width: 280px;
+}
+
+.step-indicator {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.step {
+    width: 35px;
+    height: 7px;
+    background: #222;
+    border-radius: 4px;
+}
+
+.step.done {
+    background: var(--accent);
+}
+
+.step.current {
+    background: #fff;
+    box-shadow: 0 0 10px #fff;
+}
+
+.phase-label {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: #475569;
+    letter-spacing: 1px;
+}
+
+.attribute-spotlight {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+.spotlight-content {
+    background: rgba(0,0,0,0.6);
+    padding: 8px 35px;
+    border-radius: 8px;
+    border: 2px solid;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.spot-text {
+    font-family: 'Bangers', cursive;
+    font-size: 1.6rem;
+}
+
+.arena {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px 0;
+}
+
+.arena-display {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.duel-feedback {
+    font-family: 'Bangers', cursive;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+}
+
+.duel-feedback.player {
+    color: #2ecc71;
+}
+
+.duel-feedback.bot {
+    color: #e74c3c;
+}
+
+.bot-played-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.mini-card {
+    display: flex;
+    align-items: center;
+    background: #1a1f2e;
+    padding: 6px;
+    border-radius: 8px;
+    border: 2px solid var(--accent);
+    width: 220px;
+    gap: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+.mini-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #333;
+}
+
+.mini-card-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.mini-card-info .name {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.mini-card-info .val {
+    font-family: 'Bangers';
+    font-size: 1.5rem;
+    color: var(--accent);
+}
+
+.player-hand {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    height: 410px;
+}
+
+.pro-card {
+    background: #0f121a;
+    border-radius: 12px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #242b3d;
+    position: relative;
+}
+
+.card-thumb {
+    height: 52%;
+    position: relative;
+    border-bottom: 2px solid #1e2536;
+}
+
+.card-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-name-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.95));
+    padding: 20px 5px 8px;
+    font-size: 0.95rem;
+    font-weight: 800;
+    text-align: center;
+}
+
+.card-stats-list {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: #121622;
+}
+
+.stat-row {
+    display: flex;
+    align-items: center;
+    padding: 7px 12px;
+    background: rgba(0,0,0,0.4);
+    border-radius: 5px;
+}
+
+.stat-label {
+    flex: 1;
+    font-weight: 700;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.stat-value {
+    font-family: 'Bangers', cursive;
+    font-size: 1.6rem;
+}
+
+.play-action {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.card-slot:hover .play-action {
+    opacity: 1;
+}
+
+.play-action button {
+    background: var(--accent);
+    color: #000;
+    border: none;
+    font-family: 'Bangers';
+    padding: 12px 40px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 2rem;
+}
+
+.is-used {
+    filter: grayscale(1);
+    opacity: 0.2;
+    pointer-events: none;
+}
+
+@media screen and (max-width: 768px) {
+    body#jouer {
+        overflow-y: auto; 
+        height: auto;
+    }
+
+    .game-screen {
+        padding: 10px 10px 20px 10px;
+        height: auto;
+    }
+
+    .game-nav {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .nav-block {
+        width: 100%;
+        justify-content: center !important;
+    }
+
+    .score-display {
+        font-size: 2.2rem;
+        order: -1;
+    }
+
+    .progress-center {
+        min-width: unset;
+        width: 100%;
+    }
+
+    .spotlight-content {
+        padding: 5px 15px;
+    }
+
+    .spot-text {
+        font-size: 1.2rem;
+    }
+
+    .duel-feedback {
+        font-size: 1.6rem;
+    }
+
+    .mini-card {
+        width: 180px; 
+    }
+
+    .player-hand {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 10px;
+        height: auto; 
+        margin-top: 15px;
+    }
+
+    .pro-card {
+        height: 320px; 
+    }
+
+    .card-thumb {
+        height: 40%; 
+    }
+
+    .stat-row {
+        padding: 4px 8px; 
+    }
+
+    .stat-label {
+        font-size: 0.7rem;
+    }
+
+    .stat-value {
+        font-size: 1.2rem;
+    }
+
+    .play-action button {
+        padding: 8px 20px;
+        font-size: 1.5rem;
+    }
+
+    .card-slot:active .play-action {
+        opacity: 1;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .player-hand {
+        grid-template-columns: 1fr; 
+    }
+}

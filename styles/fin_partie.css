@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+#victoire {
+    background: radial-gradient(circle, #1a4731 0%, #07090f 100%);
+}
+
+#defaite {
+    background: radial-gradient(circle, #4a1a1a 0%, #07090f 100%);
+}
+
+.result-box {
+    text-align: center;
+    background: rgba(18, 22, 34, 0.9);
+    padding: 50px;
+    border-radius: 30px;
+    border: 3px solid #00f2ff;
+    box-shadow: 0 0 50px rgba(0, 242, 255, 0.2);
+    max-width: 500px;
+    width: 90%;
+    animation: zoomIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#victoire .result-box {
+    border-color: #2ecc71;
+    box-shadow: 0 0 50px rgba(46, 204, 113, 0.3);
+}
+
+#defaite .result-box {
+    border-color: #e74c3c;
+    box-shadow: 0 0 50px rgba(231, 76, 60, 0.3);
+}
+
+.titre-statut {
+    font-family: 'Bangers', cursive;
+    font-size: 4.5rem;
+    margin: 10px 0;
+    letter-spacing: 3px;
+    text-shadow: 3px 3px 0px #000;
+}
+
+#victoire .titre-statut {
+    color: #2ecc71;
+}
+
+#defaite .titre-statut {
+    color: #e74c3c;
+}
+
+.message-statut {
+    font-size: 1.2rem;
+    color: #a0aec0;
+    line-height: 1.6;
+}
+
+.message-statut span {
+    color: #fff;
+    font-weight: bold;
+}
+
+.reward-container {
+    background: rgba(0,0,0,0.3);
+    margin: 30px 0;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.reward-container p {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    color: #718096;
+    margin-bottom: 5px;
+}
+
+.coin-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-family: 'Bangers';
+    font-size: 3.5rem;
+    color: #ffd700;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.coin-icon {
+    animation: spin 2s infinite linear;
+}
+
+.groupe-cta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-primary {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-family: 'Bangers';
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    background: #00f2ff;
+}
+
+.btn-secondary {
+    color: #718096;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}

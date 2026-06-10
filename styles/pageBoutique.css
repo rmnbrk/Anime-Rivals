@@ -1,0 +1,159 @@
+.solde-header {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.solde-badge {
+    background: var(--bleu-navy-2);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 900;
+    font-size: 1.5rem;
+    font-family: 'Bangers', cursive;
+    display: inline-block;
+    box-shadow: 0 0 15px rgba(255, 212, 0, 0.3);
+}
+
+#contenu-cartes-boutique {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)) !important;
+    gap: 35px;
+    padding: 20px;
+    align-items: stretch;
+}
+
+.carte {
+    padding: 20px;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.carte:hover {
+    transform: translateY(-5px);
+}
+
+.carte-achetee {
+    filter: grayscale(0.8) opacity(0.6);
+    pointer-events: none;
+}
+
+.img-class {
+    height: 180px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.carte-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carte-nom {
+    font-size: 1.6rem;
+    margin-bottom: 5px;
+    font-family: 'Bangers', cursive;
+}
+
+.carte-description {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #e2e8f0;
+    margin: 10px 0;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100px;
+}
+
+.prix-tag {
+    font-family: 'Bangers', cursive;
+    font-size: 1.4rem;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.carte-stats {
+    margin-top: auto;
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.barre {
+    background: #0f172a;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.remplissage {
+    height: 100%;
+    box-shadow: 0 0 10px currentColor;
+}
+
+.slot-fusion {
+    width: 120px;
+    height: 160px;
+    border: 3px dashed var(--bordure);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.2);
+    font-size: 2rem;
+    color: var(--bordure);
+    transition: all 0.3s ease;
+}
+
+.slot-fusion.active {
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 15px var(--accent);
+    background: rgba(var(--accent-rgb), 0.1);
+}
+
+.mini-carte-trigger {
+    cursor: pointer;
+    transition: transform 0.2s;
+    text-align: center;
+}
+
+.mini-carte-trigger:hover {
+    transform: scale(1.05);
+}
+
+.mini-carte-trigger img {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    object-fit: cover;
+}
+
+.mini-carte-trigger.selected img {
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+}
+
+.shop-timer-container {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #94a3b8;
+    font-family: 'Bangers', cursive;
+    font-size: 1.2rem;
+}
+
+#shop-timer {
+    color: var(--accent);
+    margin-left: 10px;
+    letter-spacing: 1px;
+}

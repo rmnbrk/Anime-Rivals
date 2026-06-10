@@ -1,0 +1,276 @@
+#admin .admin-header {
+    background: linear-gradient(180deg, #1a0a0a 0%, #2d0a0a 100%);
+    border-color: #5a0a0a;
+}
+
+#admin .admin-header .titre-site {
+    color: #ff4444;
+    text-shadow: 2px 2px 0 #000, 0 0 16px #ff444455;
+}
+
+#admin .admin-message {
+    padding: 12px 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+#admin .admin-message.success {
+    background: linear-gradient(180deg, rgba(46,204,64,.15), rgba(46,204,64,.08));
+    border: 1px solid rgba(46,204,64,.3);
+    color: #2ecc40;
+}
+
+#admin .admin-message.error {
+    background: linear-gradient(180deg, rgba(255,65,54,.15), rgba(255,65,54,.08));
+    border: 1px solid rgba(255,65,54,.3);
+    color: #ff4136;
+}
+
+#admin .admin-form {
+    background: rgba(15,29,83,.4);
+    border: 1px solid rgba(126,176,255,.2);
+    border-radius: 18px;
+    padding: 24px;
+    margin: 20px 0;
+}
+
+#admin .admin-form h3,
+#admin .admin-form h4 {
+    margin: 0 0 18px 0;
+    color: var(--accent);
+}
+
+#admin .form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+#admin .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#admin .form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+#admin .form-group label {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--texte);
+}
+
+#admin .form-group input,
+#admin .form-group select,
+#admin .form-group textarea {
+    padding: 10px 14px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(126,176,255,.25);
+    background: linear-gradient(180deg, rgba(14,26,85,.4), rgba(10,18,64,.4));
+    color: var(--texte);
+    font-family: inherit;
+}
+
+.legende-info {
+    font-size: 11px;
+    color: var(--texte-muet);
+    font-style: italic;
+    margin-top: 4px;
+}
+
+.legende-erreur {
+    font-size: 11px;
+    color: #ff4136;
+    font-weight: bold;
+    margin-top: 4px;
+    min-height: 1em;
+}
+
+#admin .form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 20px;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+#admin .form-group select option {
+    background: #0a1338;
+    color: #fff;
+    padding: 10px;
+}
+
+#admin .form-group input:focus,
+#admin .form-group select:focus,
+#admin .form-group textarea:focus {
+    outline: none;
+    border-color: #7ec4ff;
+    box-shadow: 0 0 0 3px rgba(126,196,255,.15);
+}
+
+#admin .form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+#admin .form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#admin .admin-cards-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+#admin .admin-card-item {
+    background: linear-gradient(180deg, rgba(14,26,85,.55), rgba(10,16,54,.5));
+    border: 1px solid rgba(126,176,255,.15);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.25);
+}
+
+#admin .admin-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+#admin .admin-card-header h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: var(--texte);
+}
+
+#admin .admin-card-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#admin .btn-edit,
+#admin .btn-delete {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+}
+
+#admin .btn-edit {
+    background: linear-gradient(180deg, #4CAF50, #45a049);
+    color: white;
+}
+
+#admin .btn-delete {
+    background: linear-gradient(180deg, #ff4136, #cc0000);
+    color: white;
+}
+
+#admin .admin-card-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#admin .admin-card-stats span {
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    background: rgba(126,176,255,.1);
+    color: var(--texte);
+}
+
+#admin .admin-card-desc {
+    margin-top: 12px;
+    padding: 12px;
+    background: rgba(0,0,0,.2);
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--texte-muet);
+}
+
+#admin .edit-form {
+    margin-top: 16px;
+    border-top: 1px solid rgba(126,176,255,.2);
+    padding-top: 16px;
+}
+
+.admin-search-bar {
+    background: rgba(15, 23, 42, 0.5);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,212,0,0.2);
+    margin-bottom: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.admin-search-bar .form-group {
+    margin-bottom: 0;
+    flex: 1;
+    min-width: 200px;
+}
+
+.admin-search-bar input,
+.admin-search-bar select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: white;
+}
+
+.admin-search-bar label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.char-counter {
+    font-size: 0.75rem;
+    color: #a5b4fc;
+    text-align: right;
+    margin-top: 4px;
+}
+
+.stats-aperçu {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    display: block;
+}
+
+.stats-aperçu span {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.rarete-legende {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin-top: 4px;
+    font-style: italic;
+}

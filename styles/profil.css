@@ -1,0 +1,167 @@
+#profil {
+    min-height: 100vh;
+}
+
+#profil .carte-introduction {
+    margin-top: 16px;
+    background: var(--carte, rgba(15, 29, 83, 0.8));
+    border: 1px solid var(--bordure, rgba(42, 58, 154, 0.6));
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--ombre);
+    position: relative;
+    overflow: hidden;
+}
+
+#profil .carte-introduction::before {
+    content: "";
+    position: absolute;
+    inset: -40% -30% auto -30%;
+    height: 60%;
+    background: radial-gradient(closest-side, rgba(255,255,255,0.05), transparent 70%);
+    filter: blur(30px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+#profil .carte-introduction > * {
+    position: relative;
+    z-index: 1;
+}
+
+.profil-entete {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.profil-identite {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.profil-avatar {
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: conic-gradient(from 120deg, #ffe082, #ffab00, #ffea00, #ffe082);
+    color: #131313;
+    font-weight: 900;
+    border: 2px solid rgba(255,255,255,0.2);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.profil-nom {
+    margin: 0;
+    font-family: 'Bangers', cursive;
+    font-size: 26px;
+    color: var(--accent);
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.5);
+}
+
+.profil-id {
+    margin: 0;
+    color: var(--texte-muet);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.stats-grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.stat-carte {
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(11, 27, 88, 0.4);
+    border: 1px solid rgba(126, 176, 255, 0.1);
+    text-align: center;
+}
+
+.stat-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #9fb3ff;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.stat-valeur {
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--texte);
+}
+
+.compte-grille {
+    display: grid;
+    grid-template-columns: 1fr 1.8fr;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.compte-carte {
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.solde {
+    color: var(--accent);
+    font-size: 26px;
+    text-shadow: 0 0 10px rgba(255,212,0,0.2);
+}
+
+.bio {
+    font-size: 14px;
+    color: var(--texte);
+    line-height: 1.4;
+}
+
+.bio-vide {
+    font-style: italic;
+    opacity: 0.6;
+}
+
+.bio-textarea {
+    width: 100%;
+    background: rgba(0,0,0,0.2);
+    border: 1px solid var(--bordure);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-family: inherit;
+    resize: none;
+}
+
+.profil-actions {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.titre-section {
+    font-family: 'Bangers';
+    font-size: 22px;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+@media (max-width: 800px) {
+    .stats-grille,
+    .compte-grille {
+        grid-template-columns: 1fr;
+    }
+    .profil-identite {
+        flex-direction: column;
+        text-align: center;
+    }
+}

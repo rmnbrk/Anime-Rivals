@@ -1,0 +1,106 @@
+#deck-selection {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #0f1c4d 0%, #050916 100%) !important;
+}
+
+#deck-selection .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.titre-page {
+    font-family: 'Bangers', cursive;
+    color: var(--accent);
+    font-size: clamp(32px, 4vw, 60px);
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 0 #000;
+}
+
+.deck-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.deck-sq {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    border-radius: 25px;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background: transparent;
+}
+
+.inner-content {
+    width: 100%;
+    height: 100%;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid rgba(255,255,255,0.1);
+    background: rgba(15, 29, 83, 0.4);
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.deck-sq .label {
+    font-family: 'Bangers', cursive;
+    font-size: 2.2rem;
+    color: #fff;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.5);
+}
+
+.blue .inner-content {
+    border-color: rgba(34, 211, 238, 0.2);
+}
+
+.blue:hover .inner-content {
+    background: rgba(34, 211, 238, 0.1);
+    border-color: #22d3ee;
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.3);
+}
+
+.blue:hover .label {
+    color: #22d3ee;
+}
+
+.gold .inner-content {
+    border-color: rgba(255, 212, 0, 0.2);
+}
+
+.gold:hover .inner-content {
+    background: rgba(255, 212, 0, 0.1);
+    border-color: var(--accent);
+    box-shadow: 0 0 30px rgba(255, 212, 0, 0.4);
+}
+
+.gold:hover .label {
+    color: var(--accent);
+}
+
+.deck-sq:hover {
+    transform: scale(1.08) rotate(-2deg);
+}
+
+.deck-sq:active {
+    transform: scale(0.95);
+}
+
+@media (max-width: 768px) {
+    .deck-sq {
+        width: 200px;
+        height: 200px;
+    }
+    .deck-sq .label {
+        font-size: 1.8rem;
+    }
+}

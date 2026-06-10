@@ -1,0 +1,149 @@
+.nav-header-deck {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    padding: 10px 0;
+}
+
+.solde-badge {
+    background: var(--accent);
+    color: #000;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 900;
+    font-family: 'Bangers', cursive;
+}
+
+.grid-selection {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 30px 0 160px 0;
+}
+
+.carte-selectionnable {
+    position: relative;
+    cursor: pointer;
+}
+
+.card-checkbox {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+    width: 22px;
+    height: 22px;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.carte.mini {
+    padding: 12px;
+    transition: all 0.3s ease;
+    border-width: 2px;
+    background: #0a1336;
+}
+
+.carte.mini .carte-nom {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.carte.mini .img-class {
+    height: 120px;
+    margin-bottom: 10px;
+}
+
+.carte.mini .stat-info {
+    font-size: 0.75rem;
+}
+
+.carte.mini .barre {
+    height: 4px;
+}
+
+.carte-selectionnable:has(.card-checkbox:checked) .carte {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+    box-shadow: 0 0 20px var(--accent);
+}
+
+.footer-selection {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 12, 29, 0.95);
+    backdrop-filter: blur(10px);
+    border-top: 3px solid var(--accent);
+    padding: 20px 0;
+    z-index: 1000;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.counter-container {
+    font-family: 'Bangers', cursive;
+    font-size: 1.5rem;
+    color: white;
+    min-width: 80px;
+}
+
+#selected-count {
+    color: var(--accent);
+    font-size: 2.2rem;
+}
+
+.deck-name-field {
+    flex-grow: 1;
+    max-width: 400px;
+    background: #1a1a1a;
+    border: 1px solid var(--bordure);
+    color: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+}
+
+.btns {
+    display: flex;
+    gap: 15px;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.success-alert {
+    background: rgba(0,255,0,0.1);
+    color: #00ff00;
+    border: 1px solid #00ff00;
+}
+
+.error-alert {
+    background: rgba(255,0,0,0.1);
+    color: #ff4444;
+    border: 1px solid #ff4444;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+    }
+    .deck-name-field {
+        max-width: 100%;
+    }
+}

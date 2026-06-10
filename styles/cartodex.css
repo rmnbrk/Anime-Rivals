@@ -1,0 +1,44 @@
+.form-filtres {
+    background: var(--bleu-navy-2);
+    padding: 20px;
+    border-radius: var(--rayon);
+    border: 1px solid var(--bordure);
+    margin-bottom: 40px;
+}
+
+.form-filtres .champ {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-filtres input,
+.form-filtres select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--bordure);
+    background: var(--bleu-fonce);
+    color: var(--texte);
+}
+
+.radio-group {
+    display: flex;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: var(--texte-muet);
+}
+
+#contenu-cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.bouton-secondaire-outline {
+    color: var(--accent);
+    text-decoration: underline;
+    font-weight: 800;
+    font-size: 0.9rem;
+}

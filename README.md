@@ -2,7 +2,7 @@
 
 ## C'est quoi ?
 Un jeu de collection et combats de cartes représentant des héros de mangas et animés.
-Lien du site : https://animerivals.store
+Lien du site : https://animerivals.store (update : le site sera bientôt indisponible)
 
 ## L'équipe projet
 
